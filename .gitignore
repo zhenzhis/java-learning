@@ -1,0 +1,17 @@
+# Compiled output
+*.class
+out/
+
+# IDE / Editor config
+.idea/
+*.iml
+.zed/
+
+# JDK bundled locally
+zulu*/
+
+# Other experiments (not part of Java exercises)
+tabou/
+test.cpp
+test.exe
+test.py
